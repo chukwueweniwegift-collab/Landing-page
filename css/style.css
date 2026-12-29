@@ -189,8 +189,8 @@ body {
         );
     
     mask-image: radial-gradient(
-        eclipse at center,
-        black 55% 
+        ellipse at center,
+        black 55%,
         transparent 100%
         );
     
