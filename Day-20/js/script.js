@@ -24,7 +24,7 @@ console.log(typeof passed);
 let firstName = "Gift";
 let course = "Frontend Development";
 
-console.log(`My name is $DIL0 and I am learning $DIL1.`);
+console.log(`My name is ${firstName} and I am learning ${course}.`);
 
 // Basic mathematical operations 
 let num1 = 20;
