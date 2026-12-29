@@ -34,6 +34,7 @@ console.log(num1 + num2);
 console.log(num1 - num2);
 console.log(num1 * num2);
 console.log(num1 / num2);
+console.log(num1 % num2);
 
 // This is a single-line comment
 
