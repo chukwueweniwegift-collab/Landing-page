@@ -6,6 +6,31 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+/* COLOUR AND FONT VARIABLES */
+:root {
+    --primary-color: #5B0018;
+    --secondary-color: #F8E9E6;
+    --accent-color: #D4AF37;
+    --text-color: #3B1721;
+    --white-color: #FFFFFF;
+
+    --heading-font: 'Playfair Display', serif;
+    --body-font: 'Poppins', sans-serif;
+}
+
+/* BASE STYLING */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--body-font);
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
   
 }/* HEADER */
 .header {
