@@ -1,7 +1,7 @@
 // Day 22: Loops and Arrays
 
 // Creating an array of five hobbies
-const hobbies = ["Reading", "Coding", "Music", "Dancing", "Football"];
+const hobbies = ["Reading", "Coding", "Travelling", "Singing", "writing"];
 
 // Print the first hobby
 console.log(hobbies[0]);
