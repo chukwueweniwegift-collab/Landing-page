@@ -1,1 +1,47 @@
+// Day 22: Loops and Arrays
 
+// Creating an array of five hobbies
+const hobbies = ["Reading", "Coding", "Music", "Dancing", "Football"];
+
+// Print the first hobby
+console.log(hobbies[0]);
+
+// Print the number of hobbies
+console.log(hobbies.length);
+// Changing the array
+
+// Add a new hobby
+hobbies.push("Swimming");
+console.log(hobbies);
+
+// Remove the last hobby
+hobbies.pop();
+console.log(hobbies);
+
+// Change one hobby using its index
+hobbies[1] = "Web Development";
+console.log(hobbies);
+
+
+// For loop: Print numbers 1 to 10
+
+for (let i = 1; i <= 10; i++) {
+    console.log(i);
+}
+
+// For...of loop
+
+const fruits = ["Apple", "Mango", "Orange", "Banana", "Pawpaw"];
+
+for (let fruit of fruits) {
+    console.log(fruit);
+}
+
+// While loop
+
+let count = 1;
+
+while (count <= 5) {
+    console.log(count);
+    count++;
+}
