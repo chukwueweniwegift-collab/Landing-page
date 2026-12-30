@@ -65,6 +65,18 @@ for (const number of numbers) {
     total += number;
 }
 
-console.log("Total: " + total);
+console.log("Numbers:", numbers);
+console.log("Total Sum:", total);
 
+// Finding the largest score
+const scores = [65, 80, 92, 74, 88];
+let largest = scores[0];
 
+for (const score of scores) {
+  if (score > largest) {
+    largest = score;
+  }
+}
+
+console.log("Scores:", scores);
+console.log("Largest Score:", largest);
