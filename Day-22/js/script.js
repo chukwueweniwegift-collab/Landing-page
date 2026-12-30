@@ -69,7 +69,7 @@ console.log("Numbers:", numbers);
 console.log("Total Sum:", total);
 
 // Finding the largest score
-const scores = [65, 80, 92, 74, 88];
+const scores = [10, 20, 30, 40, 50];
 let largest = scores[0];
 
 for (const score of scores) {
