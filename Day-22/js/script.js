@@ -12,15 +12,15 @@ console.log(hobbies.length);
 
 // Add a new hobby
 hobbies.push("Swimming");
-console.log(hobbies);
+console.log("After adding:", [...hobbies]);
 
 // Remove the last hobby
 hobbies.pop();
-console.log(hobbies);
+console.log("After removing:", [...hobbies]);
 
 // Change one hobby using its index
 hobbies[1] = "Web Development";
-console.log(hobbies);
+console.log("After updating:", [...hobbies]);
 
 
 // For loop: Print numbers 1 to 10
