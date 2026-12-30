@@ -43,8 +43,8 @@ if (score >= 50) {
 
 // Grade Checker
 
-let marks = 85;
-
+let marks = (Number(prompt("85"));
+                    
 if (marks >= 70) {
     console.log("Grade A");
 } else if (marks >= 60) {
@@ -63,14 +63,14 @@ let age = 20;
 let hasID = true;
 
   console.log(age >= 18 && hasID);
-  console.log(age >= 18 || hasId);
+  console.log(age >= 18 || hasID);
   console.log(!hasID);
 
 // Voting Eligibility Checker
 
-let voterAge = 20;
+let voterAge = (Number(prompt("20"));
 
-If (voterAge >= 18) {
+if (voterAge >= 18) {
    console.log("You are eligible to vote.");
 }
 else {
@@ -86,3 +86,22 @@ console.log("Addition:", firstNumber + secondNumber);
 console.log("Subtraction:", firstNumber - secondNumber);
 console.log("Multiplication:", firstNumber * secondNumber);
 console.log("Division:", firstNumber / secondNumber);
+
+// Login check
+let username = prompt("Username");
+let password = prompt("Password");
+
+if (username === "Gift" && password === "1234") {
+  console.log("Login successful");
+} else {
+  console.log("Wrong username or password");
+}
+
+// Weekend check
+let day = prompt("Enter a day");
+
+if (day === "Saturday" || day === "Sunday") {
+  console.log("It's the weekend");
+} else {
+  console.log("It's a weekday");
+}
