@@ -44,12 +44,13 @@ function isAdult(age) {
 
 const age = Number(prompt("How old are you?"));
 
+console.log(isAdult(age));
+
 if (isAdult(age)) {
     console.log("You are an adult.");
 } else {
     console.log("You are not an adult.");
 }
-
 
 // Arrow function
 
