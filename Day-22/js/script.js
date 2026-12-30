@@ -72,4 +72,16 @@ while (countdown > 0) {
 
 console.log("Go!")
 
+// Adding numbers in an array 
+
+const numbers = [10, 20, 30, 40, 50];
+
+let total = 0;
+
+for (const number of numbers) {
+    total += number;
+}
+
+console.log("Total: " + total);
+
 
