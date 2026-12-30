@@ -45,3 +45,26 @@ while (count <= 5) {
     console.log(count);
     count++;
 }
+
+
+// Times table
+
+let number = 9;
+
+for (let i = 1; i <= 12; i++) {
+    console.log(number + " x " + i + " = " + (number * i));
+}
+
+// Loop through every hobby
+
+for (const hobby of hobbies) {
+    console.log("I enjoy " + hobby);
+}
+
+// Countdown using while loop
+
+let countdown = 5;
+
+while 
+
+
