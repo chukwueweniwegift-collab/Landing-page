@@ -65,6 +65,11 @@ for (const hobby of hobbies) {
 
 let countdown = 5;
 
-while 
+while (countdown > 0) {
+    console.log(countdown);
+    countdown--;
+}
+
+console.log("Go!")
 
 
