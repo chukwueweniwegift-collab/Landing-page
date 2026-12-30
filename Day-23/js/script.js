@@ -19,7 +19,7 @@ function add(a, b) {
 const sum = add(10, 5);
 
 // Print the result
-console.log(sum);
+console.log("Addition: " + sum);
 
 // Discount calculator
 
@@ -27,17 +27,29 @@ function calculateDiscount(price, discount) {
     return price - (price * discount / 100);
 }
 
-const finalPrice = calculateDiscount(10000, 20);
+const originalPrice = 10000;
+const discount = 20;
+const finalPrice = calculateDiscount(originalPrice, discount);
 
-console.log(finalPrice);
+console.log("Original Price: ₦" + originalPrice);
+console.log("Discount: " + discount + "%");
+console.log("Final Price: ₦" + finalPrice);
 
-// Check age function 
+
+// Adult checking function
+
 function isAdult(age) {
-  return age >= 18;
+    return age >= 18;
 }
 
-console.log(isAdult(20));
-console.log(isAdult(15));
+const age = Number(prompt("How old are you?"));
+
+if (isAdult(age)) {
+    console.log("You are an adult.");
+} else {
+    console.log("You are not an adult.");
+}
+
 
 // Arrow function
 
@@ -45,7 +57,7 @@ const multiply = (a, b) => {
     return a * b;
 };
 
-console.log(multiply(5, 4));
+console.log("Multiplication: " + multiply(5, 4));
 
 // Default parameters
 
