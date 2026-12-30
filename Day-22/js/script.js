@@ -1,7 +1,7 @@
 // Day 22: Loops and Arrays
 
 // Creating an array of five hobbies
-const hobbies = ["Reading", "Coding", "Travelling", "Singing", "writing"];
+const hobbies = ["Reading", "Coding", "Travelling", "Singing", "Writing"];
 
 // Print the first hobby
 console.log(hobbies[0]);
@@ -29,23 +29,6 @@ for (let i = 1; i <= 10; i++) {
     console.log(i);
 }
 
-// For...of loop
-
-const fruits = ["Apple", "Mango", "Orange", "Banana", "Pawpaw"];
-
-for (let fruit of fruits) {
-    console.log(fruit);
-}
-
-// While loop
-
-let count = 1;
-
-while (count <= 5) {
-    console.log(count);
-    count++;
-}
-
 
 // Times table
 
@@ -70,7 +53,7 @@ while (countdown > 0) {
     countdown--;
 }
 
-console.log("Go!")
+console.log("Go!");
 
 // Adding numbers in an array 
 
