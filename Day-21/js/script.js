@@ -43,7 +43,7 @@ if (score >= 50) {
 
 // Grade Checker
 
-let marks = (Number(prompt("85"));
+let marks = (Number(prompt("Enter your score"));
                     
 if (marks >= 70) {
     console.log("Grade A");
@@ -68,7 +68,7 @@ let hasID = true;
 
 // Voting Eligibility Checker
 
-let voterAge = (Number(prompt("20"));
+let voterAge = (Number(prompt("Enter your age"));
 
 if (voterAge >= 18) {
    console.log("You are eligible to vote.");
