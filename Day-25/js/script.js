@@ -55,3 +55,32 @@ nameInput.addEventListener("input", function() {
 
   console.log("Name entered:", name);
 });
+
+
+// Sign-up Form
+
+const signupForm = document.getElementById("signupForm");
+
+const fullName = document.getElementById("fullName");
+const email = document.getElementById("email");
+
+const message = document.getElementById("message");
+
+signupForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    if (fullName.value === "" || email.value === "") {
+        message.textContent = "Please fill in all fields.";
+        message.className = "error";
+        console.log("Form submission failed.");
+    } else {
+        message.textContent = "Thank you! You signed up successfully.";
+        message.className = "success";
+        console.log("Form submitted successfully!");
+        
+        signupForm.reset();
+    }
+
+});
+
